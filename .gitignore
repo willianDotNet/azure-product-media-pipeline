@@ -1,0 +1,10 @@
+bin/
+obj/
+data/
+node_modules/
+dist/
+.env
+*.user
+*.suo
+.DS_Store
+local.settings.json

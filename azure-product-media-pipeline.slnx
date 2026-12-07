@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MediaPipeline.Api/MediaPipeline.Api.csproj" />
+    <Project Path="src/MediaPipeline.Core/MediaPipeline.Core.csproj" />
+    <Project Path="src/MediaPipeline.Functions/MediaPipeline.Functions.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MediaPipeline.Tests/MediaPipeline.Tests.csproj" />
+  </Folder>
+</Solution>

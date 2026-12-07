@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "ServiceBusConnection": "Endpoint=sb://your-namespace.servicebus.windows.net/;SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=...",
+    "BlobConnectionString": "UseDevelopmentStorage=true",
+    "BlobContainerName": "product-media",
+    "APPLICATIONINSIGHTS_CONNECTION_STRING": ""
+  }
+}

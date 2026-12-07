@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" rx="24" fill="#eff6ff"/>
+  <path d="M70 250 Q150 170 250 220 L330 240 L330 280 L70 280 Z" fill="#2563eb"/>
+  <rect x="70" y="280" width="260" height="22" rx="8" fill="#1e293b"/>
+  <text x="200" y="95" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#1e3a8a">Synthetic Sneaker</text>
+</svg>

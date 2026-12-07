@@ -1,0 +1,19 @@
+{
+  "license": "CC0-1.0 / Synthetic assets generated for azure-product-media-pipeline",
+  "assets": [
+    {
+      "fileName": "product-sneaker.svg",
+      "contentType": "image/svg+xml",
+      "productSku": "SYN-SNK-001",
+      "category": "Footwear",
+      "targetVariants": ["thumbnail", "catalog", "storefront"]
+    },
+    {
+      "fileName": "product-headset.svg",
+      "contentType": "image/svg+xml",
+      "productSku": "SYN-HDS-002",
+      "category": "Audio",
+      "targetVariants": ["thumbnail", "catalog", "storefront"]
+    }
+  ]
+}
